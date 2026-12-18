@@ -33,7 +33,7 @@ Os quatro cavalos funcionam como **eras fenomenológicas e estados espirituais**
 ## Transversal
 * Todos os narradores são não confiáveis; o eixo muda ([[0 - Guia dos Narradores Não Confiáveis]]).
 * Cada capítulo avança sem retroceder no tempo.
-* **Em aberto:** o desfecho escatológico (retorno de Cristo), o destino do Papa, o do Maestro ([[O Maestro]]).
+* **Em aberto:** o desfecho escatológico (retorno de Cristo), o destino do Papa.
 
 ## Calendário
 Ver [[1.9.3 - Calendário e Duração das Eras]]: Parte 1 (dias 1-14), Parte 2 (semanas 3-16), Parte 3 (meses 5-14), Parte 4 (mês 15 em diante).

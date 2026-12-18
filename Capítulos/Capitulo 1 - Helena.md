@@ -29,7 +29,8 @@ O entorno dele parece barulhento. Cheio de caos das ruas movimentadas do centro 
 
 — Helena, Boa noite, Paz e bem. Desculpe ligar essas horas, mas... — Percebo hesitação em sua voz — preciso da sua ajuda.
 
-Na hora só posso pensar “Não pense que vai se safar de me atrapalhar em um momento tão sagrado como esse, só porque é fofo” mas só pedi para que ele continuasse. — Eu acabei, por acidente, estragando a lombada daquele missal antigo da São Judas, sabe? Então... Se o Padre Vicente sonhar que isso aconteceu, ele me mata. Será que você pode me ajudar? Eu te pago um café, prometo!
+Na hora só posso pensar “Não pense que vai se safar de me atrapalhar em um momento tão sagrado como esse, só porque é fofo” mas só pedi para que ele continuasse. 
+— Eu acabei, por acidente, estragando a lombada daquele missal antigo da São Judas, sabe? Então... Se o Padre Vicente sonhar que isso aconteceu, ele me mata. Será que você pode me ajudar amanhã? Eu te pago um café, prometo!
 
 Lembro-me que minha cabeça se dividiu em “Ai meu Deus, mas ele só se mete em confusão...” e “Um encontro com o Tomás?! Por que é que eu to tão nervosa?”, mas acabei aceitando.  
  E cá estou eu... Entrando na igreja com uma genuflexão, já pensando em Tomás e... Nosso “encontro”.
@@ -37,7 +38,11 @@ Lembro-me que minha cabeça se dividiu em “Ai meu Deus, mas ele só se mete em
 Nunca deixo de admirar as estruturas dessa igreja. O seu estilo é de se admirar, um primor da arquitetura gótica. Realmente, muito belo. Toda vez que vejo, minha vontade de restaurar templos e igrejas antigas, para manter seus legados, só aumenta.
 
 E lá está ele, alto, com sardas, cabelos enrolados e ruivos em forma de topete, e um par de óculos redondos. Quem olha de fora, não diz que ele é tão... Enérgico, como é.  
- Ele se aproxima de mim e diz: — Ah oi, Helena! — Oooooi Tomás — Dou uma risadinha. Por que estou tão nervosa assim? Não é como se nunca tivesse falado com ele. — Como está? Pode me ajudar com o problema que te falei ontem? — Ele parece nervoso também. Será que precisa disso tudo pela lombada de um missal velho? — Claro que posso! É... — Que silêncio constrangedor... — Com licença — Me distancio dele, em direção ao Santíssimo. Qual meu problema? por que eu travei daquele jeito?  
+ Ele se aproxima de mim e diz: 
+ — Ah oi, Helena! 
+ — Oooooi Tomás — Dou uma risadinha. Por que estou tão nervosa assim? Não é como se nunca tivesse falado com ele. 
+ — Como está? Pode me ajudar com o problema que te falei ontem? — Ele parece nervoso também. Será que precisa disso tudo pela lombada de um missal velho? 
+ — Claro que posso! É... — Que silêncio constrangedor... — Com licença — Me distancio dele, em direção ao Santíssimo. Qual meu problema? por que eu travei daquele jeito?  
  Bom, vamos lá Helena, vamos seguir o dia normalmente. É só mais um domingo normal. Você consegue!  
  Chegando no Santíssimo, me apresento a Ele, com uma genuflexão, e me ajoelho em um genuflexório mais ao fundo, e coloco toda minha presente situação aos pés de Jesus. Agora estou mais calma.
 
